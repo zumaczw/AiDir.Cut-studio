@@ -10,8 +10,10 @@ def recognize(w,tracks,out,notify=None,caption_mode=False):
  sys.path.insert(0,str(base))
  import vosk
  vosk.SetLogLevel(-1)
- check(Path('vosk-model-cn-0.22/am/final.mdl').is_file(),'缺少 Vosk 中文完整版，请检查语音组件目录')
- model=vosk.Model('vosk-model-cn-0.22')
+ model_dir=base/'vosk-model-cn-0.22'
+ if not model_dir.is_dir():model_dir=Path('vosk-model-cn-0.22')
+ check((model_dir/'am/final.mdl').is_file(),'缺少 Vosk 中文完整版，请检查语音组件目录')
+ model=vosk.Model(str(model_dir))
  lines=[];anchors=[];failed=0
  total=sum(b-a for a,b,_,_ in tracks);done=0
  for ordinal,(a,b,off,path) in enumerate(tracks,1):

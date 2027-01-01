@@ -87,6 +87,22 @@ def install(host):
    rel=name[len('bridge/cep/'):]
    tasks.append((src,cep/rel,backup/'cep'/rel))
  work=ensure_desk() if host else None
+ runtime=sys.executable
+ if host and os.getenv('AIDIR_TOOLS'):
+  tools=Path(os.environ['AIDIR_TOOLS']).resolve()
+  python=tools/'env/Scripts/python.exe'
+  if python.is_file():runtime=str(python)
+  workspace=local/'workspace'
+  if work.parent.parent.resolve()==workspace.absolute():
+   links=workspace/'.director-tools'
+   if not links.exists() or (links.is_dir() and links.resolve()==links.absolute() and (links/'.aidir-managed').is_file()):
+    links.mkdir(exist_ok=True)
+    (links/'.aidir-managed').touch()
+    for name in ('voice','speech','cnclip','bin','env/Lib/site-packages/imageio_ffmpeg'):
+     src=tools/name
+     dest=links/src.name
+     if src.is_dir() and not os.path.lexists(dest):
+      sp.run(['powershell.exe','-NoProfile','-NonInteractive','-Command','New-Item -ItemType Junction -Path $env:AIDIR_LINK -Target $env:AIDIR_SRC -ErrorAction Stop | Out-Null'],env=dict(os.environ,AIDIR_LINK=str(dest),AIDIR_SRC=str(src)),check=True,creationflags=sp.CREATE_NO_WINDOW)
  def write(dest,bak,content):
   if dest.exists() and dest.read_bytes()==content:return
   if dest.exists():
@@ -102,7 +118,7 @@ def install(host):
   write(dest,bak,content)
  if host:
   write(local/'agent.json',backup/'agent.json',json.dumps(host_agent.config,ensure_ascii=False).encode())
-  write(local/'runtime.txt',backup/'runtime.txt',(sys.executable+'\r\n'+str(skill/'bridge/start_review.py')).encode('utf-16'))
+  write(local/'runtime.txt',backup/'runtime.txt',(runtime+'\r\n'+str(skill/'bridge/start_review.py')).encode('utf-16'))
  print('Skill 已安装到',skill)
  if host:
   write(Path(os.environ['APPDATA'])/'AIcutDirector/premiere.txt',backup/'premiere.txt',host['path'].encode('utf8'))
