@@ -1,0 +1,14 @@
+.story-node-editor .chorus-characters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 8px 0;
+}
+.story-node-editor .chorus-characters label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.story-node-editor .chorus-characters input {
+  width: auto;
+}

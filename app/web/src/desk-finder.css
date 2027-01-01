@@ -1,0 +1,18 @@
+.ds-find{width:min(600px,90vw);max-width:calc(100vw - 24px);max-height:86vh;box-sizing:border-box;overflow:auto;border:1px solid #d7e1ee;border-radius:14px;padding:18px;color:#1a2c47;background:white;box-shadow:0 20px 95px #142c5540}
+.ds-find::backdrop{background:#10223466}
+.ds-find input{width:100%;min-width:0;box-sizing:border-box;margin-top:12px}
+.ds-find p{color:#547091;font-size:13px;margin-block:10px}
+.ds-hits{display:grid;grid-template-columns:minmax(0,1fr);max-height:48vh;overflow:auto;gap:4px}
+.ds-hits .ds-hit{display:grid;padding:10px;gap:3px;text-align:left;border:0;background:white;color:#1b3555;white-space:normal;overflow-wrap:anywhere}
+.ds-hits .ds-hit[aria-current=true],.ds-hits .ds-hit:hover{background:#edf5ff;color:#0758bd}
+.ds-hit span,.ds-hit small{font-size:13px;color:#536d87}
+.ds-found{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:1001;width:max-content;max-width:85vw;padding:9px 12px;border:1px solid #c8dbf0;border-radius:10px;background:white;box-shadow:0 8px 25px #12294622;font-size:14px;overflow-wrap:anywhere;color:#1a3857}
+.ds-found button{padding:4px 8px}
+.ds-space .ds-reveal{outline:2px solid #2682ec;outline-offset:2px;border-radius:4px;scroll-margin:12px}
+.ds-quota{width:min(420px,92vw);color:#243951;background:var(--card,#fff);border:1px solid #d6e2f4;border-radius:12px;box-shadow:0 22px 58px #03193b29;padding:22px;white-space:normal;text-align:left;font:400 14px/1.55 system-ui,sans-serif;letter-spacing:0}
+.ds-quota::backdrop{background:rgba(18,38,68,.38)}
+.ds-quota h2{font-size:18px;margin:0 0 12px}
+.ds-quota p{margin:10px 0;white-space:normal;line-height:1.65;color:#3a506b}
+.ds-quota footer{display:flex;gap:10px;align-items:center;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.ds-quota b,.ds-quota strong{color:#165cc6}
+.ds-link .ds-reveal,.d20 .ds-reveal{outline:2px solid #2682ec;outline-offset:2px}

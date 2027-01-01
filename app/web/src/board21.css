@@ -1,0 +1,23 @@
+.board21{position:fixed;inset:4vh 3vw;z-index:2200;background:#f6f9ff;border-radius:18px;overflow:hidden;box-shadow:0 0 0 100vmax #081b3766;color:#163d66;display:flex;flex-direction:column;font:14px/1.6 system-ui}
+.board21 header,.board21 nav{display:flex;align-items:center;gap:10px;padding:14px 24px;background:white;border-bottom:1px solid #dae5f3;flex-wrap:wrap}
+.board21 header b{margin-right:auto;font-size:19px}.board21 nav{color:#60758f;font-size:13px}
+.board21 button,.board21 select,.board21 textarea{background:white;border:1px solid #cbdcf0;color:#1c508e;border-radius:7px;font:inherit;padding:6px 10px;cursor:pointer}
+.board21 button:hover,.board21 button[aria-pressed=true],.board21 header button:first-of-type{background:#0864d8;color:white}
+.board21 main{overflow:auto;flex:1;background:radial-gradient(#c2d1e5 .9px,transparent 1px) 0 0/18px 18px}
+.board21 section{position:absolute;box-sizing:border-box;width:215px;min-height:165px;padding:11px 14px;background:white;border:1px solid #c2d6ef;border-radius:13px;box-shadow:0 5px 18px #22467910}
+.board21 section b{display:inline-block;width:81%;cursor:grab;touch-action:none;color:#1a4d86;user-select:none}
+.board21 section b+button{border:0;padding:3px 7px}
+.board21 section img{width:100%;height:85px;object-fit:cover;border-radius:6px}
+.board21 section select,.board21 textarea{width:100%;font-size:12px;box-sizing:border-box}
+.board21 textarea{height:74px;padding:8px;margin:7px 0;background:#f6f9ff;resize:none;cursor:text}
+.board21 section .port{position:absolute;right:-12px;top:72px;border-radius:50%;padding:0;width:24px;height:24px;color:#1670dc}
+.board21 section .port:hover,.board21 section .port[aria-pressed=true]{color:white}
+.board21 path:hover{stroke:#d96c45;stroke-width:6;cursor:pointer}
+.board21.board-inline{position:relative;inset:auto;z-index:1;height:clamp(500px,61vh,760px);box-shadow:none;border:1px solid #d8e4f4;border-radius:12px}
+.board21 .cut21{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:8px 22px;border-bottom:1px solid #d8e4f4;color:#285788;font-size:13px}
+.board21 .cut21 input{border:1px solid #cadbef;border-radius:6px;padding:6px;color:#19487a;background:white}
+.board21 .cut21 input[type=number]{width:78px}.board21 .cut21 input:disabled{background:#e8edf4}
+.ds-space .canvas-tracks.ds-editor{display:block;margin-top:12px}.ds-space .canvas-tracks .ds-sequence{max-height:none}
+.board-inline header,.board-inline nav{padding:8px 18px}
+.board-inline main{display:block;min-height:0;padding:0;max-width:none;width:100%}
+@media(max-width:1100px){.ds-nav button{font-size:13px}}

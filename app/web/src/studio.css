@@ -1,0 +1,94 @@
+.dirnav,.dirgrid{font:14px "Microsoft YaHei",sans-serif;color:#ecece6;background:#16181b;box-sizing:border-box}
+.dirnav{height:58px;display:flex;align-items:center;gap:14px;padding:0 22px;border-bottom:1px solid #38393e}
+.dirnav strong{font:700 19px Arial;color:#79e5c1;margin-right:3vw}
+.dirnav span{margin-left:auto;font-size:12px;color:#babbbf}
+.dirnav button,.dirgrid button{background:transparent;color:inherit;border:0;border-radius:7px;padding:10px;cursor:pointer;text-align:left}
+.dirnav .sel,.dirgrid .sel,.dirgrid button:hover,.dirnav button:hover{background:#21403a;color:#81eccb}
+.dirgrid{display:grid;grid-template-columns:22% 56% 22%;height:calc(100vh - 58px);overflow:auto}
+.dirgrid aside,.dirgrid section{padding:22px 15px;overflow:auto;min-width:0}
+.dirgrid section{background:#0e1012;padding:24px 28px}
+.dirgrid aside button{width:100%;display:flex;gap:12px;align-items:center;margin:3px 0;font-size:13px}
+.dirgrid aside img{width:36%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.dirgrid small,.dirgrid p,.dirgrid .meta{display:block;color:#a1aaa9;font-size:12px;margin:7px 0}
+.dirgrid h3,.dirgrid h2{color:#fafafa;margin:14px 0}
+.dirgrid .screen{width:100%;aspect-ratio:16/9;object-fit:contain;background:black;margin-top:10px}
+.dirbar,.film{display:flex;align-items:center;justify-content:space-between;margin:14px 0}
+.dirgrid #jump{background:#74e3bb;color:#10241f;font-weight:bold;padding:10px 20px}
+.film img{width:12%;border-radius:3px;opacity:.68}.film .here{outline:2px solid #74e3bb;opacity:1}
+form.dirgrid input:not([type=checkbox]),form.dirgrid textarea{background:#20262a;color:#fff;width:100%;display:block;margin:8px 0 20px;padding:12px;border:1px solid #415458;border-radius:8px;box-sizing:border-box;font:14px/1.65 Microsoft YaHei}form.dirgrid label{color:#ccd6d5;display:block;font-size:13px}
+.shootbox{position:fixed;inset:6vh 5vw;background:#fffaf2;padding:22px;overflow:auto;z-index:100;box-shadow:0 0 0 100vw #211c1755;border-radius:18px}
+.shootbox .dirgrid{height:auto;margin-top:15px;border-radius:12px}
+.shootbox form.dirgrid,.shootbox form.dirgrid>*{background:#faf7f0;color:#443a30}
+.shootbox form.dirgrid :is(label,h2,h3,p,small){color:#524232}
+.shootbox form.dirgrid :is(input:not([type=checkbox]),textarea){background:white;color:#342c23;border-color:#ddd5c9}
+.cutbox{font:13px/1.7 "Microsoft YaHei",sans-serif;background:#f7f3eb;color:#40372f;border:1px solid #ded8ce;border-radius:12px;padding:14px;margin:14px 0;min-width:0;max-width:100%;overflow-wrap:anywhere;text-align:left}
+.cutbox button,.cutbox input{padding:6px 10px;border-radius:7px;background:white;color:#443a30;border:1px solid #dfd8ce;font:inherit;cursor:pointer;margin:2px}
+.cutbox input{width:82px}
+.cutbox .deliver,.cutbox button[aria-pressed=true]{background:#944222;color:white}
+.cutbox button:disabled:not([aria-pressed=true]){opacity:.55;cursor:default}
+.cutstrip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr));margin:10px 0;gap:4px}
+.cutstrip button{padding:4px;overflow:hidden}
+.cutstrip img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:5px;margin-bottom:4px}
+.cutbox summary{cursor:pointer}
+#agentStatus{display:block;white-space:nowrap;line-height:14px;font-size:10px!important;color:#286452!important;letter-spacing:0;padding:0;border:0;background:none}
+.topbar{display:flex;justify-content:space-between;flex-wrap:wrap;height:auto;min-height:84px;gap:10px}
+.topbar .brand-and-agent{gap:12px}
+.topbar .topbar-actions{flex-wrap:wrap;gap:8px}
+.overview>.cutstrip{grid-template-columns:repeat(auto-fit,minmax(min(100px,100%),1fr))}
+.timeline{margin:16px 0;padding-top:10px;border-top:1px solid #ded4c5}
+.timeline details{padding:6px 0}
+.timeline select{max-width:95%;padding:5px}
+.track{display:grid;grid-template-columns:75px 1fr;line-height:26px;margin:5px 0}
+.track>div{position:relative;background:#eae3d8;border-radius:5px}
+.track span{position:absolute;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;color:white;background:#426b66;border-right:2px solid #f7f3eb;padding-inline:4px;border-radius:4px;font-size:11px;box-sizing:border-box}
+.track:nth-of-type(2) span,.track:nth-of-type(6) span{background:#a85130}
+.track:nth-of-type(n+3):nth-of-type(-n+5) span{background:#526484}
+.decision{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid #ded4c5}
+.decision img{width:25%;border-radius:6px}
+.targeted .dirgrid{display:block;height:auto;background:none;color:#463e32}
+.targeted .dirgrid :is(aside,section){background:none;padding:8px}
+.targeted .dirgrid :is(h2,h3,p,small){color:#544836}
+.targeted .dirgrid aside button{width:auto;display:inline-flex}
+.targeted .dirgrid .film{display:flex}
+.targeted .dirgrid .film img{min-width:0}
+.native-check{background:#e0eee6;color:#245641;border-radius:6px;padding:9px;margin:10px 0;line-height:1.8}
+/* Project editing layout. Scope to the native reader, without changing other pages. */
+.story-reader:has(.cutbox){width:100%;max-width:1900px;grid-template-columns:clamp(330px,26vw,460px) minmax(0,1fr)}
+.story-reader:has(.cutbox) .story-reader-page{padding:24px clamp(16px,2.1vw,40px) 54px}
+.story-reader:has(.cutbox) .story-reader-page h1{font-size:clamp(22px,2vw,32px);margin:6px 0 16px}
+.story-reader:has(.cutbox) .story-reader-tree-parent{padding:3px}
+.story-reader:has(.cutbox) .story-reader-tree-children{padding:6px 5px 6px 12px}
+.story-reader:has(.cutbox) .story-reader-tree button{padding:9px 12px 22px;min-height:84px}
+.story-reader:has(.cutbox) .story-reader-nav small{font-size:11px}
+.story-reader:has(.cutbox) .story-reader-tree-parent button{padding-right:18px}
+.story-reader:has(.cutbox) .story-reader-tree-parent b{right:4px}
+.cutbox.overview{background:white;border:0;margin:0;padding:0;container-type:inline-size}
+.edit-head,.timeline-tabs{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.edit-head{justify-content:space-between;margin:0 0 14px}
+.review-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(235px,1fr);border-radius:12px;overflow:hidden;background:#192b2c;color:white;align-items:center}
+.review-grid video{width:100%;aspect-ratio:16/9;display:block;background:black}
+.review-grid>div{padding:18px 24px}
+.story-reader-page .review-grid small,.review-grid summary{color:#96d8bd}
+.story-reader-page .review-grid h3{font:600 21px/1.4 "Microsoft YaHei";color:white;margin:10px 0}
+.story-reader-page .review-grid p{font:13px/1.65 "Microsoft YaHei";color:#e0ece8;margin:5px 0}
+.review-grid details{margin-top:14px}
+.overview>.cutstrip{display:flex;overflow-x:auto;gap:8px;margin:14px 0}
+.overview>.cutstrip button{flex:1 0 124px;min-width:0;white-space:nowrap;text-overflow:ellipsis;text-align:left;font-size:12px}
+.timeline-tabs{margin-bottom:14px;border-bottom:1px solid #ded8cf}
+.timeline-tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:8px 14px;margin:0;font-weight:600}
+.timeline-tabs button[aria-pressed=true]{background:none;color:#a23e20;border-color:#b5492a}
+.timeline-body{padding:16px;background:#f7f6f2;border-radius:12px}
+.timeline-body form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px;align-items:start}
+.timeline-body form details{background:white;padding:8px 12px;border-radius:6px}
+.timeline-body form button{justify-self:start}
+.timeline-body fieldset{border:0;padding:4px;margin:0;min-width:0}
+.track{grid-template-columns:84px minmax(0,1fr);line-height:29px}
+.track span{font-size:12px;padding-inline:6px}
+.overview>details{padding:9px 0;border-bottom:1px solid #e4ded4}
+.source-drawer summary{color:#337061;cursor:pointer}
+.source-drawer>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;overflow:auto;max-height:40vh;padding:12px}
+.source-drawer article{overflow-wrap:anywhere;background:#f7f6f2;padding:10px}
+.source-drawer img{width:100%;display:block}
+@container(max-width:690px){.review-grid,.timeline-body form{grid-template-columns:1fr}.review-grid>div{padding:12px 18px}.timeline-tabs button{padding:6px 8px}}
+@media(max-width:1000px){.story-reader:has(.cutbox){grid-template-columns:minmax(0,1fr)}.shootbox form.dirgrid{grid-template-columns:1fr!important}.shootbox{inset:2vh 2vw}}
+@media(min-width:1001px) and (max-width:1550px){.topbar{padding:8px 16px}.topbar .topbar-actions{gap:6px}.topbar .topbar-actions button{padding-inline:8px}.story-reader:has(.cutbox) .story-reader-nav{top:118px;height:calc(100dvh - 130px)}}
